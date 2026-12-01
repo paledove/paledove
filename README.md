@@ -1,4 +1,6 @@
-decorate my fucking <a href="https://decomytree.net/t/PzMnGA">tree</a> too.
+<div align="center">
+
+$\color{#957642}\textsf{hi can u decorate my}$ <a href="https://decomytree.net/t/PzMnGA">tree</a> $\color{#957642}\textsf{thank u}$
 
 <img align="center" alt="divider" src="https://files.catbox.moe/kv5ge7.png">
 
