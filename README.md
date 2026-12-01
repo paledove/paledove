@@ -16,7 +16,7 @@ $\color{#957642}\textsf{Me and Floyz btw... :33c}$
 
 <img align="center" alt="divider" src="https://i.postimg.cc/brKtpWBv/Untitled130-20261126155915.png">
 
-$\color{#8B0D1B}\textsf{Call me Haru, Saki, Furina, Mizi or iTrapped!! Nicknames are fine too!!}$
+$\color{#8B0D1B}\textsf{Call me Haru, Saki, Leopa or Mizi!! Nicknames are fine too!!}$
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Shantell+Sans&pause=1000&color=957642&center=true&width=435&lines=Jestem+przez+was+przyt%C5%82oczony%2C;Genetycznie+obci%C4%85%C5%BCony.;Czuje+wielk%C4%85+s%C5%82abo%C5%9B%C4%87+w+sobie%2C+;Dla+nich+jestem+nikt." alt="Typing SVG" /></a>
 
